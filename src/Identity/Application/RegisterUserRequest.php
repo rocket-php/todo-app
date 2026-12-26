@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace Todo\Auth;
+namespace App\Identity\Application;
 
 use Rocket\Validation\Rules\Email;
 use Rocket\Validation\Rules\Length;
 
-final readonly class Credentials
+final readonly class RegisterUserRequest
 {
     public function __construct(
         #[Email]

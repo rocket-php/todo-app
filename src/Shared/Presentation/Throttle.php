@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Todo\Http;
+namespace App\Shared\Presentation;
 
 use Closure;
 use PDO;

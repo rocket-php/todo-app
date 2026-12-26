@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Todo\Database;
+namespace App\Shared\Infrastructure;
 
 use PDO;
 use Rocket\Container\Container;

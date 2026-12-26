@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Todo\Auth;
+namespace App\Identity\Application;
 
 use Attribute;
 use Rocket\Validation\Rule;
