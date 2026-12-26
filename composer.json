@@ -2,11 +2,11 @@
     "name": "asker26/rocket-todo",
     "type": "project",
     "license": "MIT",
-    "repositories": [{ "type": "path", "url": "../framework" }],
+    "repositories": [{ "type": "vcs", "url": "https://github.com/rocket-php/framework" }],
     "require": {
         "php": "^8.4",
         "ext-pdo_sqlite": "*",
-        "rocket-php/framework": "@dev"
+        "rocket-php/framework": "dev-main"
     },
     "require-dev": {
         "phpstan/phpstan": "^2.1",

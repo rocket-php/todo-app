@@ -1,6 +1,6 @@
 # Todo app
 
-A todo list with accounts, built on [Rocket PHP](../framework). SQLite storage, token sign-in, plain HTML and JavaScript.
+A todo list with accounts, built on [Rocket PHP](https://github.com/rocket-php/framework). SQLite storage, token sign-in, plain HTML and JavaScript.
 
 ```bash
 composer install
