@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Todos</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/app.js" defer></script>
+</head>
+<body>
+<main>
+    <h1>Todos</h1>
+    <p id="error" role="alert" hidden></p>
+
+    <form id="auth" hidden>
+        <label>Email <input name="email" type="email" autocomplete="username" required></label>
+        <label>Password <input name="password" type="password" autocomplete="current-password" minlength="8" required></label>
+        <div class="row">
+            <button value="login">Sign in</button>
+            <button value="register" class="secondary">Create account</button>
+        </div>
+    </form>
+
+    <section id="todos" hidden>
+        <form id="new" class="row">
+            <input name="title" placeholder="What needs doing?" aria-label="Title" maxlength="200" required>
+            <input name="due_date" type="date" aria-label="Due date">
+            <button>Add</button>
+        </form>
+        <ul id="list"></ul>
+        <p id="empty">Nothing to do.</p>
+        <div class="row between">
+            <small id="who"></small>
+            <button id="logout" class="secondary">Sign out</button>
+        </div>
+    </section>
+</main>
+</body>
+</html>
